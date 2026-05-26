@@ -6,7 +6,7 @@ export default function Home() {
       </h1>
 
       <p className="mt-4 text-xl text-gray-300">
-        Bienvenue sur la plateforme futuriste de films.
+        Bienvenue sur Bienvenue sur DARKFLIX.
       </p>
 
       <input
